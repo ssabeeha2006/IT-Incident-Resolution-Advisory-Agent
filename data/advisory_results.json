@@ -1,0 +1,21 @@
+[
+    {
+        "result_id": "fe6cba3b-26c7-481c-9924-dfbcdb2dcc6e",
+        "saved_at": "2026-12-15T21:29:34.237836+05:30",
+        "user_inputs": {
+            "location": "Pune",
+            "service": "Printer",
+            "issue": "printer offline"
+        },
+        "outcome": "Human IT support is required.",
+        "evidence": [
+            "INC-2005",
+            "IT_Troubleshooting_Guide.pdf"
+        ],
+        "missing_information": [],
+        "limitations": [
+            "Uses demonstration data."
+        ],
+        "human_review_required": true
+    }
+]

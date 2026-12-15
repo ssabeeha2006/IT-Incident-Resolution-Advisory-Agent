@@ -1,0 +1,46 @@
+{
+    "data_classification": "SYNTHETIC DEMONSTRATION DATA - NOT REAL",
+    "purpose": "Illustrative rules for local development and testing only; not approved organizational policy.",
+    "confirmation_required": "Confirm all keywords, priority levels, thresholds, duplicate-ticket criteria, and ticket authorization with the trainer or authorized IT owner.",
+    "rules": [
+        {
+            "service": "Wi-Fi",
+            "symptom_keywords": [
+                "cannot connect",
+                "no internet",
+                "disconnected",
+                "frequent disconnection",
+                "cannot join"
+            ],
+            "default_priority": "High",
+            "escalate_after_attempts": 2,
+            "rule_status": "Illustrative demo rule - confirm with trainer before use"
+        },
+        {
+            "service": "Printer",
+            "symptom_keywords": [
+                "offline",
+                "not printing",
+                "print job stuck",
+                "printer not found",
+                "paper error"
+            ],
+            "default_priority": "Medium",
+            "escalate_after_attempts": 2,
+            "rule_status": "Illustrative demo rule - confirm with trainer before use"
+        },
+        {
+            "service": "Email",
+            "symptom_keywords": [
+                "not syncing",
+                "cannot send",
+                "cannot receive",
+                "sign in",
+                "delayed messages"
+            ],
+            "default_priority": "Medium",
+            "escalate_after_attempts": 2,
+            "rule_status": "Illustrative demo rule - confirm with trainer before use"
+        }
+    ]
+}

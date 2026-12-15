@@ -1,0 +1,6 @@
+SYNTHETIC DEMONSTRATION DATA - NOT REAL
+
+All rows in outages.csv, incidents.csv, and tickets.csv are fictional records created for application development and testing.
+The CSV column names are kept aligned with the project data-source plan. This notice applies to every row in those files.
+escalation_rules.json contains illustrative rules only. The thresholds and priorities are not approved company policy.
+Do not represent these records as real company data or use them for real IT support decisions.

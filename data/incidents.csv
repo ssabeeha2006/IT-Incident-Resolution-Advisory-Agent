@@ -1,0 +1,21 @@
+incident_ref,location,service,operating_system,symptom,resolution_summary,status,related_outage_ref,last_updated
+INC-2001,Chennai,Wi-Fi,Windows,cannot connect to Wi-Fi,Confirmed correct network name and checked Wi-Fi adapter state; user reconnected.,Resolved,,2026-12-10 09:15
+INC-2002,Chennai,Wi-Fi,macOS,connected but no internet,Checked whether other users were affected and referred possible site issue to network support.,Open,OUT-1001,2026-12-15 08:55
+INC-2003,Coimbatore,Email,Windows,email not syncing,Checked application connection state and network availability; sync resumed after app restart.,Resolved,,2026-12-09 15:40
+INC-2004,Coimbatore,Email,macOS,cannot send email,Checked whether issue affected one mailbox or multiple users; awaiting mail team review.,In Progress,OUT-1002,2026-12-15 09:20
+INC-2005,Pune,Printer,Windows,printer offline,"Checked power, connection, selected printer, and queue status; printer became available.",Resolved,OUT-1003,2026-12-14 17:30
+INC-2006,Pune,Printer,macOS,print job stuck,Confirmed selected printer and checked printer availability; referred persistent queue issue.,In Progress,,2026-12-12 12:05
+INC-2007,Bengaluru,Wi-Fi,Windows,frequent disconnection,Checked network selection and whether nearby users had the same symptom; escalated for access-point review.,Open,OUT-1004,2026-12-14 13:30
+INC-2008,Bengaluru,Email,Windows,mail application asks to sign in,Confirmed account context without collecting credentials; referred sign-in issue to account support.,Open,,2026-12-11 10:10
+INC-2009,Hyderabad,Email,macOS,delayed incoming messages,Checked service status and documented delayed delivery; awaiting service update.,Open,OUT-1005,2026-12-15 10:10
+INC-2010,Hyderabad,Printer,Windows,printer not printing,Checked paper and displayed device status; user reported no visible hardware warning.,In Progress,,2026-12-08 11:45
+INC-2011,Mumbai,Printer,Windows,printer unavailable,Checked whether the device was powered on and confirmed printer selection; outage status needs confirmation.,Open,OUT-1006,2026-12-15 07:45
+INC-2012,Delhi,Wi-Fi,macOS,cannot join office network,Confirmed Wi-Fi enabled and correct network selected; related site issue remains under investigation.,Open,OUT-1007,2026-12-15 09:45
+INC-2013,Kochi,Email,Windows,mailbox not updating,Checked network access and application connection status; issue cleared after application restart.,Resolved,OUT-1008,2026-12-13 16:55
+INC-2014,Chennai,Printer,Windows,print queue paused,Checked selected printer and queue state; service team monitoring after recovery.,In Progress,OUT-1009,2026-12-15 11:25
+INC-2015,Jaipur,Wi-Fi,Windows,no internet access,Confirmed expected network selection; status of local network service is not verified.,Open,OUT-1010,2026-12-15 07:05
+INC-2016,Pune,Email,macOS,cannot sign in to email,Did not request credentials; referred account access issue to authorized support.,Open,OUT-1011,2026-12-15 10:40
+INC-2017,Bengaluru,Printer,macOS,printer not found,Confirmed printer selection and availability; issue resolved after service restoration.,Resolved,OUT-1012,2026-12-12 14:20
+INC-2018,Mumbai,Wi-Fi,Windows,intermittent wireless connection,Checked whether multiple users were affected and recorded symptoms for network support.,In Progress,,2026-12-07 09:00
+INC-2019,Delhi,Email,Windows,cannot receive email,Checked scope of issue and mail application connection; referred to mail support for review.,In Progress,,2026-12-06 16:15
+INC-2020,Kochi,Printer,Windows,printer shows paper error,Asked user to check the displayed paper tray message without dismantling equipment; referred persistent error.,Open,,2026-12-05 13:25

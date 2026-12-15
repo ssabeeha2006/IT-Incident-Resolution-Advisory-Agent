@@ -1,0 +1,15 @@
+ticket_id,employee_id,location,issue,priority,created_at
+T-3001,EMP-1042,Pune,Printer offline - Windows,Medium,2026-12-14 17:35
+T-3002,EMP-1088,Chennai,Wi-Fi cannot connect,High,2026-12-15 08:58
+T-3003,EMP-1120,Coimbatore,Email not syncing,Medium,2026-12-09 15:45
+T-3004,EMP-1175,Hyderabad,Delayed incoming email,Medium,2026-12-15 10:12
+T-3005,EMP-1211,Delhi,Office Wi-Fi unavailable,High,2026-12-15 09:50
+T-3006,EMP-1250,Mumbai,Shared printer unavailable,Medium,2026-12-15 07:50
+T-3007,EMP-1304,Bengaluru,Printer not found,Low,2026-12-12 14:25
+T-3008,EMP-1333,Kochi,Email mailbox not updating,Low,2026-12-13 17:00
+T-3009,EMP-1382,Pune,Email sign-in failure,High,2026-12-15 10:42
+T-3010,EMP-1401,Jaipur,Wi-Fi internet access issue,High,2026-12-15 07:08
+T-3011,EMP-1500,Pune,Printer offline - Windows,Medium,2026-12-15 20:24
+T-3012,EMP-1700,Pune,printer offline - Windows,Medium,2026-12-15 20:37
+T-3013,EMP-1800,Pune,printer offline - Windows,Medium,2026-12-15 20:57
+T-3014,E1042,Salem,printer offline - Windows,Medium,2026-12-15 23:00

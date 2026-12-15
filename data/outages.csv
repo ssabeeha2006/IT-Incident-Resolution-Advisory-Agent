@@ -1,0 +1,13 @@
+outage_ref,location,service,status,update_text,last_updated
+OUT-1001,Chennai,Wi-Fi,Active,Network team is investigating intermittent wireless connectivity in the office.,2026-12-15 08:45
+OUT-1002,Coimbatore,Email,Monitoring,Mail delivery delays have reduced; service stability is being monitored.,2026-12-15 09:10
+OUT-1003,Pune,Printer,Resolved,Shared printer connectivity was restored and the queue was cleared.,2026-12-14 17:20
+OUT-1004,Bengaluru,Wi-Fi,Resolved,Wireless access point maintenance is complete; connectivity is restored.,2026-12-14 13:05
+OUT-1005,Hyderabad,Email,Active,Some users may experience delayed incoming email while the service is investigated.,2026-12-15 10:00
+OUT-1006,Mumbai,Printer,Unknown,The latest status update is unavailable; IT support confirmation is required.,2026-12-15 07:30
+OUT-1007,Delhi,Wi-Fi,Active,A reported network issue is under investigation by the infrastructure team.,2026-12-15 09:35
+OUT-1008,Kochi,Email,Resolved,The reported mail synchronization issue has been marked resolved.,2026-12-13 16:40
+OUT-1009,Chennai,Printer,Monitoring,Print service has recovered; the support team is monitoring repeat failures.,2026-12-15 11:15
+OUT-1010,Jaipur,Wi-Fi,Unknown,No verified status update is available for this sample record.,2026-12-15 06:50
+OUT-1011,Pune,Email,Active,Email sign-in failures are being reviewed by the sample service desk.,2026-12-15 10:25
+OUT-1012,Bengaluru,Printer,Resolved,The shared printer is responding after service restoration.,2026-12-12 14:00
